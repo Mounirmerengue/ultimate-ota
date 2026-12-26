@@ -1,18 +1,31 @@
 {
-  "version": "11.0.1",
-  "build": 31298,
-  "apkUrl": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.1-build31298/noria-31298-universal-7b77a8b76031.apk",
+  "version": "11.0.2",
+  "build": 31299,
+  "apkUrl": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.2-build31299/noria-31299-universal-77127e23842d.apk",
   "apkUrls": {
-    "armeabi-v7a": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.1-build31298/noria-31298-armeabi-v7a-4b7edd485846.apk",
-    "arm64-v8a": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.1-build31298/noria-31298-arm64-v8a-b2e055f1f291.apk",
-    "x86_64": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.1-build31298/noria-31298-x86_64-bf86bd3841b9.apk"
+    "armeabi-v7a": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.2-build31299/noria-31299-armeabi-v7a-5ab58151f579.apk",
+    "arm64-v8a": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.2-build31299/noria-31299-arm64-v8a-6a409b608bfd.apk",
+    "x86_64": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.2-build31299/noria-31299-x86_64-549b89149899.apk"
   },
   "apkBuilds": {
-    "armeabi-v7a": 31298,
-    "arm64-v8a": 31298,
-    "x86_64": 31298
+    "armeabi-v7a": 31299,
+    "arm64-v8a": 31299,
+    "x86_64": 31299
   },
-  "firestickApkUrl": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.1-build31298/noria-31298-armeabi-v7a-4b7edd485846.apk",
-  "changelog": "Améliorations et corrections de bugs.",
+  "firestickApkUrl": "https://github.com/Mounirmerengue/ultimate-ota/releases/download/v11.0.2-build31299/noria-31299-armeabi-v7a-5ab58151f579.apk",
+  "changelog": "• Moins de blocages, surtout avec un gros catalogue\n• Changer de code sans perdre ses favoris ni ses reprises\n• Récupérer ses favoris d'un fournisseur à l'autre\n• Vitesse de lecture de 0,5x à 2x\n• Messages plus clairs quand le fournisseur refuse",
+  "changelogs": {
+    "fr": "• Moins de blocages, surtout avec un gros catalogue\n• Changer de code sans perdre ses favoris ni ses reprises\n• Récupérer ses favoris d'un fournisseur à l'autre\n• Vitesse de lecture de 0,5x à 2x\n• Messages plus clairs quand le fournisseur refuse",
+    "en": "• Fewer freezes, especially with a large catalogue\n• Change your code without losing favourites or resume points\n• Bring your favourites over from one provider to another\n• Playback speed from 0.5x to 2x\n• Clearer messages when the provider refuses",
+    "de": "• Weniger Hänger, vor allem bei großem Katalog\n• Code ändern, ohne Favoriten und Wiedergabestände zu verlieren\n• Favoriten von einem Anbieter zum anderen übernehmen\n• Wiedergabegeschwindigkeit von 0,5x bis 2x\n• Klarere Meldungen, wenn der Anbieter ablehnt",
+    "it": "• Meno blocchi, soprattutto con un catalogo grande\n• Cambiare codice senza perdere preferiti e riprese\n• Recuperare i preferiti da un fornitore all'altro\n• Velocità di riproduzione da 0,5x a 2x\n• Messaggi più chiari quando il fornitore rifiuta",
+    "es": "• Menos bloqueos, sobre todo con un catálogo grande\n• Cambiar de código sin perder favoritos ni reanudaciones\n• Recuperar los favoritos de un proveedor a otro\n• Velocidad de reproducción de 0,5x a 2x\n• Mensajes más claros cuando el proveedor rechaza",
+    "nl": "• Minder haperingen, vooral met een grote catalogus\n• Van code wisselen zonder favorieten en kijkposities te verliezen\n• Favorieten overnemen van de ene aanbieder naar de andere\n• Afspeelsnelheid van 0,5x tot 2x\n• Duidelijkere meldingen wanneer de aanbieder weigert",
+    "zh": "• 减少卡顿，尤其是内容目录很大时\n• 更换代码时不会丢失收藏和观看进度\n• 可将收藏从一个服务商转移到另一个\n• 播放速度可从 0.5 倍调到 2 倍\n• 服务商拒绝访问时，提示更清楚",
+    "ar": "• توقفات أقل، خاصة مع مكتبة كبيرة\n• تغيير الرمز دون فقدان المفضلة ومواضع المتابعة\n• استعادة المفضلة من مزوّد إلى آخر\n• سرعة تشغيل من 0.5x إلى 2x\n• رسائل أوضح عندما يرفض المزوّد الاتصال",
+    "ru": "• Меньше зависаний, особенно с большим каталогом\n• Смена кода без потери избранного и мест просмотра\n• Перенос избранного от одного провайдера к другому\n• Скорость воспроизведения от 0,5x до 2x\n• Более понятные сообщения при отказе провайдера",
+    "pt": "• Menos bloqueios, sobretudo com um catálogo grande\n• Mudar de código sem perder favoritos nem pontos de retoma\n• Recuperar os favoritos de um fornecedor para outro\n• Velocidade de reprodução de 0,5x a 2x\n• Mensagens mais claras quando o fornecedor recusa",
+    "tr": "• Özellikle büyük kataloglarda daha az donma\n• Favorileri ve kaldığınız yerleri kaybetmeden kod değiştirme\n• Favorileri bir sağlayıcıdan diğerine aktarma\n• 0,5x ile 2x arası oynatma hızı\n• Sağlayıcı reddettiğinde daha açık mesajlar"
+  },
   "mandatory": false
 }
